@@ -6,7 +6,7 @@
 
 部署于 Streamlit Community Cloud：
 
-https://douban-sentiment-streamlit.streamlit.app
+https://douban-movie-insight.streamlit.app
 
 ## 功能
 
